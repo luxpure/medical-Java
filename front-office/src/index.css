@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/*@import 'react-toastify/dist/ReactToastify.css';*/
+.logo-white {
+  filter: brightness(0) invert(1); 
+}
+
+html {
+  font-family: 'Inter';
+}
+
+
+@keyframes shine {
+  100% {
+    left: 125%;
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.animate-shine {
+  animation: shine 0.8s ease-in-out;
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 2s ease-in-out infinite;
+}
